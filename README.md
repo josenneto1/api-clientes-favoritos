@@ -11,11 +11,9 @@ API REST para cadastrar clientes, consultar produtos de uma API externa (Fake St
 
 | Item | Link |
 | --- | --- |
-| API publicada | `https://api-clientes-favoritos.SEU-USUARIO.workers.dev` |
-| Repositório | `https://github.com/SEU-USUARIO/api-clientes-favoritos` |
-| Front-end (desafio) | `https://SEU-PROJETO.pages.dev` |
-
-> Substitua os links acima depois de publicar.
+| API publicada | `https://api-clientes-favoritos.joseneto01.workers.dev` |
+| Repositório | `https://github.com/josenneto1/api-clientes-favoritos` |
+| Front-end (desafio) | Não publicado |
 
 ---
 
