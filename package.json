@@ -1,0 +1,22 @@
+{
+  "name": "api-clientes-favoritos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST de clientes e produtos favoritos com Cloudflare Workers, D1 e Fake Store API",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply clientes-favoritos-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply clientes-favoritos-db --remote",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.0.0"
+  }
+}

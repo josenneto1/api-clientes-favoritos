@@ -1,0 +1,11 @@
+name = "api-clientes-favoritos"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+
+# Crie o banco com: npx wrangler d1 create clientes-favoritos-db
+# e cole abaixo o database_id que o comando exibir.
+[[d1_databases]]
+binding = "DB"
+database_name = "clientes-favoritos-db"
+database_id = "5e30e225-9a24-4e44-bcbc-dea4fe3fe869"
+migrations_dir = "migrations"
