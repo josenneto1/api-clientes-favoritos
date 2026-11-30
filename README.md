@@ -66,7 +66,7 @@ Os produtos **não** são cadastrados no banco. A tabela `favorites` guarda apen
 ### 1. Instalar dependências
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 ```
 
 ### 2. Autenticar o Wrangler na Cloudflare
@@ -343,7 +343,7 @@ A API já responde com **CORS** habilitado.
 3. Para usar a API publicada, abra com `?api=` ou edite a constante `API_URL` no início do `<script>`:
 
 ```
-http://localhost:8788/?api=https://api-clientes-favoritos.SEU-USUARIO.workers.dev
+http://localhost:8788/?api=https://api-clientes-favoritos.joseneto01.workers.dev
 ```
 
 ### Publicar no Cloudflare Pages
@@ -351,7 +351,7 @@ http://localhost:8788/?api=https://api-clientes-favoritos.SEU-USUARIO.workers.de
 Antes de publicar, edite `API_URL` em `frontend/index.html` para a URL do seu Worker. Depois:
 
 ```bash
-npx wrangler pages deploy frontend --project-name=SEU-PROJETO
+npx wrangler pages deploy frontend --project-name=vitrine-joseneto
 ```
 
 ---
